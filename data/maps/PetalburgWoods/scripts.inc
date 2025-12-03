@@ -266,7 +266,7 @@ Text_PetalburgWoods_Celebi_SignEventChampion:
 	.string "around the large tree.\p"
 	.string "It’s hard to make out, but it speaks\n"
 	.string "of a THUNDER, VOLCANO,\l"
-	.string "and AURORA POKéMON…\p"
+	.string "and Aurora Pokémon…\p"
 	.string "Wait… I know those descriptions…\n"
 	.string "Three beasts… but…\p"
 	.string "Not from this region…?\n"
