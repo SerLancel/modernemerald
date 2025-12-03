@@ -278,7 +278,7 @@ static const u8 sCarbosDesc[] = _(
 
 static const u8 sCalciumDesc[] = _(
     "Raises the base\n"
-    "SP. ATK stat of one\n"
+    "Sp. Atk stat of one\n"
     "Pokémon.");
 
 static const u8 sRareCandyDesc[] = _(
@@ -293,7 +293,7 @@ static const u8 sPPUpDesc[] = _(
 
 static const u8 sZincDesc[] = _(
     "Raises the base\n"
-    "SP. DEF stat of one\n"
+    "Sp. Def stat of one\n"
     "Pokémon.");
 
 static const u8 sPPMaxDesc[] = _(
@@ -334,7 +334,7 @@ static const u8 sXAccuracyDesc[] = _(
 
 static const u8 sXSpecialDesc[] = _(
     "Raises the stat\n"
-    "SP. ATK during one\n"
+    "Sp. Atk during one\n"
     "battle.");
 
 static const u8 sPokeDollDesc[] = _(
@@ -630,12 +630,12 @@ static const u8 sQualotBerryDesc[] = _(
 static const u8 sHondewBerryDesc[] = _(
     "Makes a Pokémon\n"
     "friendly but lowers\n"
-    "base SP. ATK.");
+    "base Sp. Atk.");
 
 static const u8 sGrepaBerryDesc[] = _(
     "Makes a Pokémon\n"
     "friendly but lowers\n"
-    "base SP. DEF.");
+    "base Sp. Def.");
 
 static const u8 sTamatoBerryDesc[] = _(
     "Makes a Pokémon\n"
@@ -704,12 +704,12 @@ static const u8 sSalacBerryDesc[] = _(
 
 static const u8 sPetayaBerryDesc[] = _(
     "A hold item that\n"
-    "raises SP. ATK in\n"
+    "raises Sp. Atk in\n"
     "a pinch.");
 
 static const u8 sApicotBerryDesc[] = _(
     "A hold item that\n"
-    "raises SP. DEF in\n"
+    "raises Sp. Def in\n"
     "a pinch.");
 
 static const u8 sLansatBerryDesc[] = _(
@@ -795,17 +795,17 @@ static const u8 sCleanseTagDesc[] = _(
 
 static const u8 sSoulDewDesc[] = _(
     "Hold item: raises\n"
-    "SP. ATK & SP. DEF of\n"
+    "Sp. Atk & Sp. Def of\n"
     "Latios & Latias.");
 
 static const u8 sDeepSeaToothDesc[] = _(
     "A hold item that\n"
-    "raises the SP. ATK\n"
+    "raises the Sp. Atk\n"
     "of Clamperl.");
 
 static const u8 sDeepSeaScaleDesc[] = _(
     "A hold item that\n"
-    "raises the SP. DEF\n"
+    "raises the Sp. Def\n"
     "of Clamperl.");
 
 static const u8 sSmokeBallDesc[] = _(
@@ -850,7 +850,7 @@ static const u8 sDragonScaleDesc[] = _(
 
 static const u8 sLightBallDesc[] = _(
     "A hold item that\n"
-    "raises the SP. ATK\n"
+    "raises the Sp. Atk\n"
     "of Pikachu.");
 
 static const u8 sSoftSandDesc[] = _(
@@ -1158,8 +1158,8 @@ static const u8 sTM03Desc[] = _(
     "that may confuse.");
 
 static const u8 sTM04Desc[] = _(
-    "Raises SP. ATK and\n"
-    "SP. DEF by focusing\n"
+    "Raises Sp. Atk and\n"
+    "Sp. Def by focusing\n"
     "the mind.");
 
 static const u8 sTM05Desc[] = _(
@@ -1220,7 +1220,7 @@ static const u8 sTM15Desc[] = _(
 static const u8 sTM16Desc[] = _(
     "Creates a wall of\n"
     "light that lowers\n"
-    "SP. ATK damage.");
+    "Sp. Atk damage.");
 
 static const u8 sTM17Desc[] = _(
     "Negates all damage,\n"
@@ -1285,12 +1285,12 @@ static const u8 sTM28Desc[] = _(
 static const u8 sTM29Desc[] = _(
     "A powerful psychic\n"
     "attack that may\n"
-    "lower SP. DEF.");
+    "lower Sp. Def.");
 
 static const u8 sTM30Desc[] = _(
     "Hurls a dark lump\n"
     "at the foe. It may\n"
-    "lower SP. DEF.");
+    "lower Sp. Def.");
 
 static const u8 sTM31Desc[] = _(
     "Destroys barriers\n"
@@ -1390,7 +1390,7 @@ static const u8 sTM49Desc[] = _(
 static const u8 sTM50Desc[] = _(
     "Enables full-power\n"
     "attack, but sharply\n"
-    "lowers SP. ATK.");
+    "lowers Sp. Atk.");
 
 
 static const u8 sHM01Desc[] = _(
@@ -1421,7 +1421,7 @@ static const u8 sHM05Desc[] = _(
 static const u8 sHM06Desc[] = _(
     "A rock-crushingly\n"
     "tough attack that\n"
-    "may lower SP. DEF.");
+    "may lower Defense.");
 
 static const u8 sHM07Desc[] = _(
     "Attacks the foe\n"
@@ -1578,97 +1578,97 @@ static const u8 sOldSeaMapDesc[] = _(
 static const u8 sAdamantMintDesc[] = _(
     "Changes Pokémon\n"
     "nature to Adamant.\n"
-    "+ATK, -SP.ATK");
+    "+Atk, -Sp.Atk");
 
 static const u8 sBoldMintDesc[] = _(
     "Changes Pokémon\n"
     "nature to Bold.\n"
-    "+DEF, -ATK");
+    "+Def, -Atk");
 
 static const u8 sBraveMintDesc[] = _(
     "Changes Pokémon\n"
     "nature to Brave.\n"
-    "+ATK, -SPD");
+    "+Atk, -Spd");
 
 static const u8 sCalmMintDesc[] = _(
     "Changes Pokémon\n"
     "nature to Calm.\n"
-    "+SP.DEF, -ATK");
+    "+Sp.Def, -Atk");
 
 static const u8 sCarefulMintDesc[] = _(
     "Changes Pokémon\n"
     "nature to Careful.\n"
-    "+SP.DEF, -SP.ATK");
+    "+Sp.Def, -Sp.Atk");
 
 static const u8 sGentleMintDesc[] = _(
     "Changes Pokémon\n"
     "nature to Gentle.\n"
-    "+SP.DEF, -DEF");
+    "+Sp.Def, -Def");
 
 static const u8 sHastyMintDesc[] = _(
     "Changes Pokémon\n"
     "nature to Hasty.\n"
-    "+SPD, -DEF");
+    "+Spd, -Def");
 
 static const u8 sImpishMintDesc[] = _(
     "Changes Pokémon\n"
     "nature to Impish.\n"
-    "+DEF, -SP.ATK");
+    "+Def, -Sp.Atk");
 
 static const u8 sJollyMintDesc[] = _(
     "Changes Pokémon\n"
     "nature to Jolly.\n"
-    "+SPD, -SP.ATK");
+    "+Spd, -Sp.Atk");
 
 static const u8 sLaxMintDesc[] = _(
     "Changes Pokémon\n"
     "nature to Lax.\n"
-    "+DEF, -SP.DEF");
+    "+Def, -Sp.Def");
 
 static const u8 sLonelyMintDesc[] = _(
     "Changes Pokémon\n"
     "nature to Lonely.\n"
-    "+ATK, -DEF");
+    "+Atk, -Def");
 
 static const u8 sMildMintDesc[] = _(
     "Changes Pokémon\n"
     "nature to Mild.\n"
-    "+SP.ATK, -DEF");
+    "+Sp.Atk, -Def");
 
 static const u8 sModestMintDesc[] = _(
     "Changes Pokémon\n"
     "nature to Modest.\n"
-    "+SP.ATK, -ATK");
+    "+Sp.Atk, -Atk");
 
 static const u8 sNaiveMintDesc[] = _(
     "Changes Pokémon\n"
     "nature to Naive.\n"
-    "+SPD, -SP.DEF");
+    "+Spd, -Sp.Def");
 
 static const u8 sNaughtyMintDesc[] = _(
     "Changes Pokémon\n"
     "nature to Naughty.\n"
-    "+ATK, -SP.DEF");
+    "+Atk, -Sp.Def");
 
 static const u8 sQuietMintDesc[] = _(
     "Changes Pokémon\n"
     "nature to Quiet.\n"
-    "+SP.ATK, -SPD");
+    "+Sp.Atk, -Spd");
 
 static const u8 sRashMintDesc[] = _(
     "Changes Pokémon\n"
     "nature to Rash.\n"
-    "+SP.ATK, -SP.DEF");
+    "+Sp.Atk, -Sp.Def");
 
 static const u8 sRelaxedMintDesc[] = _(
     "Changes Pokémon\n"
     "nature to Relaxed.\n"
-    "+DEF, -SPD");
+    "+Def, -Spd");
 
 static const u8 sSassyMintDesc[] = _(
     "Changes Pokémon\n"
     "nature to Sassy.\n"
-    "+SP.DEF, -SPD");
+    "+Sp.Def, -Spd");
 
 static const u8 sSeriousMintDesc[] = _(
     "Changes Pokémon\n"
@@ -1678,7 +1678,7 @@ static const u8 sSeriousMintDesc[] = _(
 static const u8 sTimidMintDesc[] = _(
     "Changes Pokémon\n"
     "nature to Timid.\n"
-    "+SPD, -ATK");
+    "+Spd, -Atk");
 
 static const u8 sInfiniteRepel[] = _(
     "Repels Pokémon\n"
